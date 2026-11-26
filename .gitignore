@@ -1,0 +1,8 @@
+# Maven build output
+**/target/
+
+# Selenium screenshots and generated reports
+00_Chapter-Prompt_Eng/Selenium Framework/reports/
+
+# Compiled Java classes
+*.class
